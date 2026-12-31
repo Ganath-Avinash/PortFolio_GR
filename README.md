@@ -1,68 +1,9 @@
-# 🌐 Personal Portfolio Website
+# My first portfolio
 
-## 👋 About the Project
+The first version of my portfolio site, in plain HTML, CSS and JavaScript.
 
-This repository contains the source code for my personal portfolio website.
+**It has been replaced.** The current site is [ganathavinash.site](https://www.ganathavinash.site), and its code is in [PortFolio_GR_v1.1](https://github.com/Ganath-Avinash/PortFolio_GR_v1.1).
 
-The website showcases:
-- My skills
-- Projects
-- Academic journey
-- Technical expertise
-- Contact information
+To see the old one, open `index.html` in a browser.
 
-It is fully designed and developed by me.
-
----
-
-## 👨‍💻 About Me
-
-- 🎓 B.E CSE – 2nd Year  
-- 🏫 Amrita Vishwa Vidyapeetham  
-- 💻 Full-Stack Developer  
-- 🤖 AI Agent Builder  
-
-I am passionate about building intelligent and scalable web applications.  
-Recently, I started integrating AI agents into websites to automate specific tasks.
-
----
-
-## 🚀 Features of the Website
-
-- Responsive Design
-- Modern UI/UX
-- Project Showcase Section
-- Skills Section
-- Contact Form
-- Social Media Integration
-- Clean Navigation
-
----
-
-## 🛠 Technologies Used
-
-- HTML5
-- CSS3
-- JavaScript
-- Responsive Design Techniques
-- GitHub Pages (Deployment)
-
----
-
-## 🤖 Current Focus
-
-- Full-Stack Development
-- AI Frameworks
-- Building Task-Specific AI Agents
-- Fine-tuning Specialized Agents
-- Integrating AI into Web Applications
-
----
-## 📫 Connect With Me
-
-- LinkedIn: https://www.linkedin.com/in/ganath-avinash-3265a8343
-- Portfolio: https://ganath-avinash.github.io/PortFolio_GR/
-
----
-
-### ⭐ If you like the project, feel free to star the repository!
+Made by [Ganath Avinash](https://github.com/Ganath-Avinash).
